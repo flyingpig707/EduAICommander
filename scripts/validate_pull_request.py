@@ -51,11 +51,12 @@ def main() -> int:
                         f"contributor path owner {parts[1]!r} must match authenticated PR author {args.pr_author!r}"
                     )
     else:
-        allowed_prefixes = ("book/", "media/")
+        # site/ 是基金会官网页面，与 book/ 同属维护者编辑边界；改 book/ 书稿仍须同步更新 CONTRIBUTORS.md
+        allowed_prefixes = ("book/", "media/", "site/")
         allowed_files = {"CONTRIBUTORS.md", "CHANGELOG.md"}
         forbidden = [path for path in changed if not path.startswith(allowed_prefixes) and path not in allowed_files]
         if forbidden:
-            errors.append("editorial PRs may change only book/, media/, CONTRIBUTORS.md, and CHANGELOG.md")
+            errors.append("editorial PRs may change only book/, media/, site/, CONTRIBUTORS.md, and CHANGELOG.md")
             errors.extend(f"  forbidden: {path}" for path in forbidden)
         if any(path.startswith("book/") for path in changed) and "CONTRIBUTORS.md" not in changed:
             errors.append("an editorial PR changing book/ must also update CONTRIBUTORS.md")

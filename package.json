@@ -8,6 +8,7 @@
     "docs:dev": "vitepress dev book",
     "docs:build": "vitepress build book",
     "docs:preview": "vitepress preview book",
+    "build": "pnpm run docs:build && node scripts/assemble-site.mjs",
     "content:check": "python3 scripts/normalize_markdown.py --check book/*.md",
     "contributions:check": "python3 scripts/validate_contributions.py"
   },

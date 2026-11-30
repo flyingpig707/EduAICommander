@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>申请合作 · 院校入口与合作伙伴入口｜中关村中科创新创业教育基金会</title>
+<meta name="description" content="院校申请：教师培训、学生实训营、学院共建试点落地；合作伙伴申请：专项基金捐赠、产业共建、基地合作。提交合作意向，基金会秘书处将安排专项沟通。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+.apply-tabs{display:flex;gap:12px;margin-bottom:26px}
+.apply-tabs button{border:1px solid #c8d5e8;background:#fff;border-radius:999px;padding:11px 24px;font-size:14px;font-weight:850;color:var(--muted);cursor:pointer;transition:all .2s}
+.apply-tabs button.on{background:var(--orange);border-color:var(--orange);color:#fff}
+.apply-tabs button:hover:not(.on){border-color:var(--blue);color:var(--blue)}
+.panel{display:none}
+.panel.on{display:block}
+.ok{margin-top:14px;font-size:13px;color:#0c7a3d;background:#effaf3;border:1px solid #bfe8cd;border-radius:10px;padding:10px 14px;display:none}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="rail">
+    <div class="wordmark"><a href="index.html">中关村中科创新创业教育基金会<small>ZHONGGUANCUN ZHONGKE EDUCATION FOUNDATION</small></a></div>
+    <nav class="topnav">
+      <a href="index.html#mission">教育宗旨</a>
+      <a href="index.html#projects">重点项目</a>
+      <a href="index.html#partner">专项基金</a>
+      <a href="apply.html" class="navcta">申请合作</a>
+      <a href="index.html#contact">联系</a>
+    </nav>
+  </div>
+</div>
+
+<section class="hero-mini">
+  <div class="rail">
+    <p class="crumb"><a href="index.html">首页</a> / 申请合作</p>
+    <h1>申请合作：<br><span>院校入口</span>与<span>合作伙伴入口</span></h1>
+    <p class="lede">填写以下信息并生成申请邮件，发送至基金会秘书处（<b>foundation@zcice.org</b>），我们将安排专项沟通。以下两个入口也可以直接在邮件中说明来意。</p>
+    <div class="apply-tabs" style="margin-top:24px">
+      <button id="tab-school" class="on" onclick="showPanel('school')" type="button">院校申请入口</button>
+      <button id="tab-partner" onclick="showPanel('partner')" type="button">合作伙伴申请入口</button>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:56px">
+  <div class="rail">
+
+    <!-- 院校申请 -->
+    <div id="panel-school" class="panel apply-panel on">
+      <header class="head" style="margin-bottom:26px">
+        <div class="eye">院校申请入口</div>
+        <h2>为本校申请项目落地</h2>
+        <p>适用于<b>高校、职业院校、地方教育系统</b>。建议从一期师资培训或一次学生实训营开始，跑通成果后再扩展至微专业、实习基地等长期共建。</p>
+      </header>
+      <form id="form-school" onsubmit="return sendSchool(event)">
+        <div class="apply-grid">
+          <div>
+            <div class="f-row"><label>单位名称 *</label><input id="s-org" required placeholder="如：XX大学 / XX职业技术学院 / XX区教委"></div>
+            <div class="f-row"><label>联系人与职务 *</label><input id="s-person" required placeholder="如：王老师 教务处"></div>
+            <div class="f-row"><label>联系方式 *</label><input id="s-contact" required placeholder="电话或邮箱"></div>
+            <div class="f-row"><label>拟申请项目 *</label>
+              <select id="s-project">
+                <option value="教师成长项目（师资培训、教材与课程支持）">教师成长项目（师资培训、教材与课程支持）</option>
+                <option value="学生AI实训与跨学科学段设计项目（实训营、实习基地）">学生AI实训与跨学科学段设计项目（实训营、实习基地）</option>
+                <option value="AI产业学院合作项目（微专业、智匠班、联合实验室）">AI产业学院合作项目（微专业、智匠班、联合实验室）</option>
+                <option value="尚未确定，希望先沟通">尚未确定，希望先沟通</option>
+              </select>
+            </div>
+          </div>
+          <div>
+            <div class="f-row"><label>期待时间与规模</label><input id="s-scale" placeholder="如：2027年春季学期，首期30名教师"></div>
+            <div class="f-row"><label>初步设想与需求描述 *</label><textarea id="s-desc" required placeholder="请简述贵校现状、希望解决的问题与期待的合作形式"></textarea></div>
+            <button class="btn primary" type="submit" style="width:100%">生成申请邮件 →</button>
+            <div class="ok" id="ok-school">申请邮件已在您的邮件客户端中生成，请确认收件人与内容后发送。</div>
+            <p class="f-hint">提交后基金会秘书处将安排专项沟通；正式立项以双方确认的立项文件为准。信息仅用于本次合作沟通。</p>
+          </div>
+        </div>
+      </form>
+    </div>
+
+    <!-- 合作伙伴申请 -->
+    <div id="panel-partner" class="panel apply-panel">
+      <header class="head" style="margin-bottom:26px">
+        <div class="eye">合作伙伴申请入口</div>
+        <h2>以专项基金加入教育公益</h2>
+        <p>适用于<b>捐赠方、软件与大模型企业、产业园区与实习基地、投资机构</b>。通过专项基金捐赠、产业共建或基地合作方式加入。</p>
+      </header>
+      <form id="form-partner" onsubmit="return sendPartner(event)">
+        <div class="apply-grid">
+          <div>
+            <div class="f-row"><label>机构名称 *</label><input id="p-org" required placeholder="如：XX科技有限公司 / XX公益基金会"></div>
+            <div class="f-row"><label>联系人与职务 *</label><input id="p-person" required placeholder="姓名与职务"></div>
+            <div class="f-row"><label>联系方式 *</label><input id="p-contact" required placeholder="电话或邮箱"></div>
+            <div class="f-row"><label>拟合作方式 *</label>
+              <select id="p-way">
+                <option value="专项基金捐赠（定向支持三大项目之一）">专项基金捐赠（定向支持三大项目之一）</option>
+                <option value="产业共建（课程、平台、师资公益授权与共建）">产业共建（课程、平台、师资公益授权与共建）</option>
+                <option value="基地合作（承接学生实训与产投对接）">基地合作（承接学生实训与产投对接）</option>
+                <option value="其他合作形式">其他合作形式</option>
+              </select>
+            </div>
+          </div>
+          <div>
+            <div class="f-row"><label>支持方向</label>
+              <select id="p-project">
+                <option value="教师成长项目">教师成长项目</option>
+                <option value="学生AI实训与跨学科学段设计项目">学生AI实训与跨学科学段设计项目</option>
+                <option value="AI产业学院合作项目">AI产业学院合作项目</option>
+                <option value="不限方向，希望先了解">不限方向，希望先了解</option>
+              </select>
+            </div>
+            <div class="f-row"><label>资源与诉求简述 *</label><textarea id="p-desc" required placeholder="请简述贵机构可投入的资源（资金、技术、课程、场地、渠道）与期待的合作价值"></textarea></div>
+            <button class="btn primary" type="submit" style="width:100%">生成申请邮件 →</button>
+            <div class="ok" id="ok-partner">申请邮件已在您的邮件客户端中生成，请确认收件人与内容后发送。</div>
+            <p class="f-hint">专项基金按「方向沟通—方案设计—协议签订—资金到位—项目启动」五步设立；合规承诺见首页「专项基金合作」一节。信息仅用于本次合作沟通。</p>
+          </div>
+        </div>
+      </form>
+    </div>
+
+  </div>
+</section>
+
+<section class="cta" style="padding-top:64px;padding-bottom:64px">
+  <div class="rail">
+    <div class="eye" style="color:#8db7ff">Need help?</div>
+    <h2>不确定从哪个入口开始？</h2>
+    <p>直接来信说明贵单位情况，基金会秘书处会为您推荐合适的合作方式。</p>
+    <div class="acts">
+      <a class="btn primary" href="mailto:foundation@zcice.org">foundation@zcice.org</a>
+      <a class="btn" href="index.html">返回首页</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="rail">
+    <div class="brandline">
+      <span>官网课程与方法论共建：AI共生岛 · AI指挥官教育体系</span>
+    </div>
+    <div class="fine">© 2026 中关村中科创新创业教育基金会 · 正式信息以基金会公开发布文件为准。</div>
+  </div>
+</footer>
+
+<script>
+function showPanel(which) {
+  document.getElementById('panel-school').classList.toggle('on', which === 'school');
+  document.getElementById('panel-partner').classList.toggle('on', which === 'partner');
+  document.getElementById('tab-school').classList.toggle('on', which === 'school');
+  document.getElementById('tab-partner').classList.toggle('on', which === 'partner');
+}
+var params = new URLSearchParams(location.search);
+if (params.get('apply') === 'partner') showPanel('partner');
+var preset = params.get('project');
+if (preset === 'teachers') { document.getElementById('s-project').selectedIndex = 0; document.getElementById('p-project').selectedIndex = 0; }
+if (preset === 'students') { document.getElementById('s-project').selectedIndex = 1; document.getElementById('p-project').selectedIndex = 1; }
+if (preset === 'college') { document.getElementById('s-project').selectedIndex = 2; document.getElementById('p-project').selectedIndex = 2; }
+function mailto(subject, bodyLines) {
+  var body = encodeURIComponent(bodyLines.join('\n'));
+  location.href = 'mailto:foundation@zcice.org?subject=' + encodeURIComponent(subject) + '&body=' + body;
+  return true;
+}
+function sendSchool(e) {
+  e.preventDefault();
+  mailto('院校合作申请｜' + document.getElementById('s-org').value, [
+    '【院校合作申请】', '',
+    '单位名称：' + document.getElementById('s-org').value,
+    '联系人：' + document.getElementById('s-person').value,
+    '联系方式：' + document.getElementById('s-contact').value,
+    '拟申请项目：' + document.getElementById('s-project').value,
+    '期待时间与规模：' + (document.getElementById('s-scale').value || '未填写'),
+    '需求描述：' + document.getElementById('s-desc').value
+  ]);
+  document.getElementById('ok-school').style.display = 'block';
+  return false;
+}
+function sendPartner(e) {
+  e.preventDefault();
+  mailto('合作伙伴合作申请｜' + document.getElementById('p-org').value, [
+    '【合作伙伴合作申请】', '',
+    '机构名称：' + document.getElementById('p-org').value,
+    '联系人：' + document.getElementById('p-person').value,
+    '联系方式：' + document.getElementById('p-contact').value,
+    '拟合作方式：' + document.getElementById('p-way').value,
+    '支持方向：' + document.getElementById('p-project').value,
+    '资源与诉求：' + document.getElementById('p-desc').value
+  ]);
+  document.getElementById('ok-partner').style.display = 'block';
+  return false;
+}
+</script>
+
+</body>
+</html>

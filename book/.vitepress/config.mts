@@ -7,6 +7,8 @@ const chapter = (text: string, file: string) => ({
 
 export default defineConfig({
   lang: 'zh-CN',
+  // 阅读站部署在基金会官网子路径 /book/ 下（见仓库根 edgeone.json 与 scripts/assemble-site.mjs）
+  base: '/book/',
   title: '教育AI指挥官（高校版）',
   titleTemplate: ':title｜教育AI指挥官（高校版）',
   description: '《教育AI指挥官（高校版）》——成为AI指挥官，培养AI指挥官：高校高职的AI实训指南。刘继军、吴鹏等著。',

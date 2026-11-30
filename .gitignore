@@ -2,6 +2,7 @@
 node_modules/
 book/.vitepress/cache/
 book/.vitepress/dist/
+dist/
 *.log
 .env
 .env.*
