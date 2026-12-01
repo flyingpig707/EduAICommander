@@ -53,7 +53,7 @@
       <header class="head" style="margin-bottom:26px">
         <div class="eye">院校申请入口</div>
         <h2>为本校申请项目落地</h2>
-        <p>适用于<b>高校、职业院校、地方教育系统</b>。建议从一期师资培训或一次学生实训营开始，跑通成果后再扩展至微专业、实习基地等长期共建。</p>
+        <p>适用于<b>高校、职业院校、地方教育系统</b>。建议从一次研讨会、一期工作坊或一场实训营开始，跑通成果后再扩展至长期合作。</p>
       </header>
       <form id="form-school" onsubmit="return sendSchool(event)">
         <div class="apply-grid">
@@ -61,11 +61,11 @@
             <div class="f-row"><label>单位名称 *</label><input id="s-org" required placeholder="如：XX大学 / XX职业技术学院 / XX区教委"></div>
             <div class="f-row"><label>联系人与职务 *</label><input id="s-person" required placeholder="如：王老师 教务处"></div>
             <div class="f-row"><label>联系方式 *</label><input id="s-contact" required placeholder="电话或邮箱"></div>
-            <div class="f-row"><label>拟申请项目 *</label>
+            <div class="f-row"><label>拟参与调研 *</label>
               <select id="s-project">
-                <option value="教师成长项目（师资培训、教材与课程支持）">教师成长项目（师资培训、教材与课程支持）</option>
-                <option value="学生AI实训与跨学科学段设计项目（实训营、实习基地）">学生AI实训与跨学科学段设计项目（实训营、实习基地）</option>
-                <option value="AI产业学院合作项目（微专业、智匠班、联合实验室）">AI产业学院合作项目（微专业、智匠班、联合实验室）</option>
+                <option value="教师成长调研（工作坊、师资实训营）">教师成长调研（工作坊、师资实训营）</option>
+                <option value="创业教育调研（学生实训营、课程案例）">创业教育调研（学生实训营、课程案例）</option>
+                <option value="新专业建设调研（微专业、产业学院经验）">新专业建设调研（微专业、产业学院经验）</option>
                 <option value="尚未确定，希望先沟通">尚未确定，希望先沟通</option>
               </select>
             </div>
@@ -85,8 +85,8 @@
     <div id="panel-partner" class="panel apply-panel">
       <header class="head" style="margin-bottom:26px">
         <div class="eye">合作伙伴申请入口</div>
-        <h2>以专项基金加入教育公益</h2>
-        <p>适用于<b>捐赠方、软件与大模型企业、产业园区与实习基地、投资机构</b>。通过专项基金捐赠、产业共建或基地合作方式加入。</p>
+        <h2>成为合作调研伙伴</h2>
+        <p>适用于<b>企业、产业园区与实习基地、投资机构、捐赠方</b>。通过合作调研、产业共建或基地合作方式加入。</p>
       </header>
       <form id="form-partner" onsubmit="return sendPartner(event)">
         <div class="apply-grid">
@@ -96,7 +96,7 @@
             <div class="f-row"><label>联系方式 *</label><input id="p-contact" required placeholder="电话或邮箱"></div>
             <div class="f-row"><label>拟合作方式 *</label>
               <select id="p-way">
-                <option value="专项基金捐赠（定向支持调研项目之一）">专项基金捐赠（定向支持调研项目之一）</option>
+                <option value="合作调研（围绕教师成长、创业教育、新专业建设）">合作调研（围绕教师成长、创业教育、新专业建设）</option>
                 <option value="产业共建（课程、平台、师资公益授权与共建）">产业共建（课程、平台、师资公益授权与共建）</option>
                 <option value="基地合作（承接学生实训与产投对接）">基地合作（承接学生实训与产投对接）</option>
                 <option value="其他合作形式">其他合作形式</option>
@@ -115,7 +115,7 @@
             <div class="f-row"><label>资源与诉求简述 *</label><textarea id="p-desc" required placeholder="请简述贵机构可投入的资源（资金、技术、课程、场地、渠道）与期待的合作价值"></textarea></div>
             <button class="btn primary" type="submit" style="width:100%">生成申请邮件 →</button>
             <div class="ok" id="ok-partner">申请邮件已在您的邮件客户端中生成，请确认收件人与内容后发送。</div>
-            <p class="f-hint">合作按「方向沟通—方案设计—协议签订—资金到位—项目启动」推进。信息仅用于本次合作沟通。</p>
+            <p class="f-hint">合作按「方向沟通—方案设计—合作确认—组织实施—成果沉淀」推进。信息仅用于本次合作沟通。</p>
           </div>
         </div>
       </form>
