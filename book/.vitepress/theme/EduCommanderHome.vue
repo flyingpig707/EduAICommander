@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { ref } from 'vue'
 import { withBase } from 'vitepress'
+import heroCapabilitiesImg from '../../assets/ai-commander-capabilities.png'
 
 const usePrompt = '阅读 https://github.com/flyingpig707/EduAICommander/tree/main/skills/edu-ai-commander-companion 并加载《教育AI指挥官（高校版）》应用技能包，把这本书作为我的教改与实训工作手册'
 const coauthorPrompt = '阅读 https://github.com/flyingpig707/EduAICommander/tree/main/skills/edu-ai-commander-coauthor 并参与《教育AI指挥官（高校版）》共同写作'
@@ -51,7 +52,7 @@ async function copyPrompt(kind: string, text: string) {
       </div>
 
       <div class="signal-hero__visual">
-        <img :src="withBase('/assets/ai-commander-capabilities.png')" alt="AI指挥官三大核心能力模型：商业能力、AI能力与专业能力三力融合，AI指挥官等于指挥型人才" />
+        <img :src="heroCapabilitiesImg" alt="AI指挥官三大核心能力模型：商业能力、AI能力与专业能力三力融合，AI指挥官等于指挥型人才" />
         <p class="visual-kicker">THREE CAPABILITIES<br />× SIX INNOVATIONS</p>
       </div>
     </section>
