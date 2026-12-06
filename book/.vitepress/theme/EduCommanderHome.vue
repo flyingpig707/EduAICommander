@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { ref } from 'vue'
+import { withBase } from 'vitepress'
 
 const usePrompt = '阅读 https://github.com/flyingpig707/EduAICommander/tree/main/skills/edu-ai-commander-companion 并加载《教育AI指挥官（高校版）》应用技能包，把这本书作为我的教改与实训工作手册'
 const coauthorPrompt = '阅读 https://github.com/flyingpig707/EduAICommander/tree/main/skills/edu-ai-commander-coauthor 并参与《教育AI指挥官（高校版）》共同写作'
@@ -43,14 +44,14 @@ async function copyPrompt(kind: string, text: string) {
         <p class="signal-hero__tagline">高校与高职的 AI 教改、实训与开门办学指南</p>
         <p class="signal-hero__authors">刘继军 · 吴鹏 等 著</p>
         <div class="signal-actions">
-          <a class="signal-button signal-button--primary" href="/01-%E5%BA%8F%E8%A8%80%E4%B8%8E%E5%86%B3%E7%AD%96%E8%80%85%E5%AF%BC%E8%AF%BB">开始阅读</a>
-          <a class="signal-button signal-button--secondary" href="/toolkit.html" target="_blank">🖨️ A4行动工具卡</a>
+          <a class="signal-button signal-button--primary" :href="withBase('/01-%E5%BA%8F%E8%A8%80%E4%B8%8E%E5%86%B3%E7%AD%96%E8%80%85%E5%AF%BC%E8%AF%BB')">开始阅读</a>
+          <a class="signal-button signal-button--secondary" :href="withBase('/toolkit.html')" target="_blank">🖨️ A4行动工具卡</a>
           <a class="signal-button signal-button--secondary" href="#use">用 Agent 把书用起来</a>
         </div>
       </div>
 
       <div class="signal-hero__visual">
-        <img src="/assets/ai-commander-capabilities.png" alt="AI指挥官三大核心能力模型：商业能力、AI能力与专业能力三力融合，AI指挥官等于指挥型人才" />
+        <img :src="withBase('/assets/ai-commander-capabilities.png')" alt="AI指挥官三大核心能力模型：商业能力、AI能力与专业能力三力融合，AI指挥官等于指挥型人才" />
         <p class="visual-kicker">THREE CAPABILITIES<br />× SIX INNOVATIONS</p>
       </div>
     </section>
@@ -92,9 +93,9 @@ async function copyPrompt(kind: string, text: string) {
       <h2 id="about-title">教师与所培养的人，<br />都要在AI时代成长为AI指挥官。</h2>
       <p>算力大通胀正在同时重写两条成长路径：教师如何教书，学生凭什么立足。《教育AI指挥官（高校版）》以“专业能力 × AI能力 × 商业与管理能力”三力融合模型作答，系统拆解新教法、新助手、新教材、新课程、新学段、新人才“六新”改革，并提供 13 页即拿即用的 A4 标准打印版教改与实训行动工具卡手册。</p>
       <div style="display: flex; gap: 28px; flex-wrap: wrap;">
-        <a class="text-link" href="/00-%E5%B0%81%E9%9D%A2">查看全书目录</a>
-        <a class="text-link" href="/13-%E9%99%84%E5%BD%95-%E8%A1%8C%E5%8A%A8%E5%B7%A5%E5%85%B7%E7%AE%B1%E6%80%BB%E9%9B%86">查看“十问十策”速查总表</a>
-        <a class="text-link" href="/toolkit.html" target="_blank">打开 13 页 A4 打印版工具卡手册 ↗</a>
+        <a class="text-link" :href="withBase('/00-%E5%B0%81%E9%9D%A2')">查看全书目录</a>
+        <a class="text-link" :href="withBase('/13-%E9%99%84%E5%BD%95-%E8%A1%8C%E5%8A%A8%E5%B7%A5%E5%85%B7%E7%AE%B1%E6%80%BB%E9%9B%86')">查看“十问十策”速查总表</a>
+        <a class="text-link" :href="withBase('/toolkit.html')" target="_blank">打开 13 页 A4 打印版工具卡手册 ↗</a>
       </div>
     </section>
   </main>
