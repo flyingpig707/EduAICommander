@@ -1,0 +1,207 @@
+{
+  "desktop-1440": {
+    "title": "AI共生岛教育线 · 做教育AI指挥官——AI时代三阶段教育",
+    "horizontalOverflow": false,
+    "foundationMentions": false,
+    "wordmark": "AI共生岛 · 教育线AI-LOOP ISLAND · AI COMMANDER EDUCATION",
+    "navLinks": [
+      "三阶段图谱",
+      "接力丛书",
+      "高校调研",
+      "合作样板",
+      "申请合作",
+      "联系"
+    ],
+    "heroStats": [
+      "3 段基础教育 · 高等教育 · 终身职业教育",
+      "4 本接力丛书 · 贯通三个阶段",
+      "2 站在线阅读 · 高校版与创业版"
+    ],
+    "stageCards": [
+      {
+        "no": "阶段一 · 基础教育（青少年）",
+        "h": 152.3
+      },
+      {
+        "no": "阶段二 · 高等教育（高校/高职）",
+        "h": 152.3
+      },
+      {
+        "no": "阶段三 · 终身职业教育（离校后）",
+        "h": 152.3
+      }
+    ],
+    "basePrinciples": [
+      "底盘一 · 三力融合",
+      "底盘二 · 两个核心角色",
+      "底盘三 · 一条进阶阶梯",
+      "底盘四 · 实践方式"
+    ],
+    "bookCards": [
+      {
+        "title": "《青少年AI指挥官》",
+        "stage": "基础教育",
+        "link": "https://www.learn-together.cn/books/commander/",
+        "linkText": "查看系列书目 →"
+      },
+      {
+        "title": "《教育AI指挥官（高校版）》",
+        "stage": "高等教育",
+        "link": "/book/",
+        "linkText": "全书在线免费阅读 ↗"
+      },
+      {
+        "title": "《职场AI指挥官》（暂名）",
+        "stage": "终身职业 · 职场翼",
+        "link": "https://www.learn-together.cn/books/commander/",
+        "linkText": "查看系列书目 →"
+      },
+      {
+        "title": "《创业AI指挥官》",
+        "stage": "终身职业 · 创业翼",
+        "link": "https://startup.learn-together.cn/",
+        "linkText": "在线阅读 v0.2 ↗"
+      }
+    ],
+    "relayText": "接力关系：基础教育把「会自己出题、能辨别真假」的年轻人送进大学；高校版第 9 章（OPC 突击营与三周实训）直接对接《创业AI指挥官》，第 11 章为两翼提供区",
+    "projectCards": [
+      "教师成长调研：院校如何帮助教师适应AI时代",
+      "创业教育调研：学生怎样在真实项目里学会指挥",
+      "新专业建设调研：AI时代的专业怎么建"
+    ],
+    "sectionEyes": [
+      "AI共生岛 · AI 时代教育行动",
+      "丛书 · 高等教育阶段",
+      "01 · Map · 三阶段图谱",
+      "02 · Foundation · 统一底盘",
+      "03 · Books · 接力丛书",
+      "04 · Programs · 高校合作调研",
+      "05 · Evidence · 已跑通的样板",
+      "06 · Apply · 申请入口",
+      "07 · About · 关于教育线",
+      "Next step"
+    ],
+    "rail": {
+      "width": 1140,
+      "x": 150
+    },
+    "heroImageLoaded": true,
+    "powersLoaded": true
+  },
+  "mobile-390": {
+    "title": "AI共生岛教育线 · 做教育AI指挥官——AI时代三阶段教育",
+    "horizontalOverflow": false,
+    "foundationMentions": false,
+    "wordmark": "AI共生岛 · 教育线AI-LOOP ISLAND · AI COMMANDER EDUCATION",
+    "navLinks": [
+      "三阶段图谱",
+      "接力丛书",
+      "高校调研",
+      "合作样板",
+      "申请合作",
+      "联系"
+    ],
+    "heroStats": [
+      "3 段基础教育 · 高等教育 · 终身职业教育",
+      "4 本接力丛书 · 贯通三个阶段",
+      "2 站在线阅读 · 高校版与创业版"
+    ],
+    "stageCards": [
+      {
+        "no": "阶段一 · 基础教育（青少年）",
+        "h": 152.3
+      },
+      {
+        "no": "阶段二 · 高等教育（高校/高职）",
+        "h": 152.3
+      },
+      {
+        "no": "阶段三 · 终身职业教育（离校后）",
+        "h": 152.3
+      }
+    ],
+    "basePrinciples": [
+      "底盘一 · 三力融合",
+      "底盘二 · 两个核心角色",
+      "底盘三 · 一条进阶阶梯",
+      "底盘四 · 实践方式"
+    ],
+    "bookCards": [
+      {
+        "title": "《青少年AI指挥官》",
+        "stage": "基础教育",
+        "link": "https://www.learn-together.cn/books/commander/",
+        "linkText": "查看系列书目 →"
+      },
+      {
+        "title": "《教育AI指挥官（高校版）》",
+        "stage": "高等教育",
+        "link": "/book/",
+        "linkText": "全书在线免费阅读 ↗"
+      },
+      {
+        "title": "《职场AI指挥官》（暂名）",
+        "stage": "终身职业 · 职场翼",
+        "link": "https://www.learn-together.cn/books/commander/",
+        "linkText": "查看系列书目 →"
+      },
+      {
+        "title": "《创业AI指挥官》",
+        "stage": "终身职业 · 创业翼",
+        "link": "https://startup.learn-together.cn/",
+        "linkText": "在线阅读 v0.2 ↗"
+      }
+    ],
+    "relayText": "接力关系：基础教育把「会自己出题、能辨别真假」的年轻人送进大学；高校版第 9 章（OPC 突击营与三周实训）直接对接《创业AI指挥官》，第 11 章为两翼提供区",
+    "projectCards": [
+      "教师成长调研：院校如何帮助教师适应AI时代",
+      "创业教育调研：学生怎样在真实项目里学会指挥",
+      "新专业建设调研：AI时代的专业怎么建"
+    ],
+    "sectionEyes": [
+      "AI共生岛 · AI 时代教育行动",
+      "丛书 · 高等教育阶段",
+      "01 · Map · 三阶段图谱",
+      "02 · Foundation · 统一底盘",
+      "03 · Books · 接力丛书",
+      "04 · Programs · 高校合作调研",
+      "05 · Evidence · 已跑通的样板",
+      "06 · Apply · 申请入口",
+      "07 · About · 关于教育线",
+      "Next step"
+    ],
+    "rail": {
+      "width": 342,
+      "x": 24
+    },
+    "heroImageLoaded": true,
+    "powersLoaded": true
+  },
+  "pages": {
+    "apply.html": {
+      "title": "申请合作 · 院校入口与合作伙伴入口｜AI共生岛教育线",
+      "foundation": false,
+      "overflow": false
+    },
+    "project-teachers.html": {
+      "title": "教师成长调研 · 院校如何帮助教师适应AI时代｜AI共生岛教育线",
+      "foundation": false,
+      "overflow": false
+    },
+    "project-students.html": {
+      "title": "创业教育调研 · 学生怎样在真实项目里学会指挥｜AI共生岛教育线",
+      "foundation": false,
+      "overflow": false
+    },
+    "project-college.html": {
+      "title": "新专业建设调研 · AI时代的专业怎么建｜AI共生岛教育线",
+      "foundation": false,
+      "overflow": false
+    },
+    "no-such-page-404-test": {
+      "title": "页面未找到 · AI共生岛教育线",
+      "foundation": false,
+      "overflow": false
+    }
+  }
+}

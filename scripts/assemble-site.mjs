@@ -1,9 +1,9 @@
 #!/usr/bin/env node
 /**
- * 拼装整站产物：基金会官网（site/）在根路径，阅读站（VitePress 产物）在 /book/ 子路径。
+ * 拼装整站产物：教育线官网（site/）在根路径，阅读站（VitePress 产物）在 /book/ 子路径。
  *
  * 输入：
- *   site/                 基金会官网静态页（纯 HTML，无构建）
+ *   site/                 教育线官网静态页（纯 HTML，无构建）
  *   book/.vitepress/dist  `pnpm run docs:build` 的 VitePress 产物（base=/book/）
  * 输出：
  *   dist/                 EdgeOne Pages 部署目录（见根目录 edgeone.json）
@@ -26,7 +26,7 @@ const NO_PAGE_404 = `<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<title>页面未找到 · 中关村中科创新创业教育基金会</title>
+<title>页面未找到 · AI共生岛教育线</title>
 <meta http-equiv="refresh" content="8;url=/">
 <style>
 body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0b1f4d;color:#eef2fb;
@@ -43,9 +43,9 @@ a.ghost{color:#dce6ff}
 <body>
 <main>
 <h1>404</h1>
-<p>页面不存在或已迁移。基金会官网三大项目与合作入口在首页；《教育AI指挥官（高校版）》全书阅读站在 /book/。</p>
+<p>页面不存在或已迁移。教育线首页与高校合作调研入口在首页；《教育AI指挥官（高校版）》全书阅读站在 /book/。</p>
 <div>
-<a class="primary" href="/">返回基金会官网首页</a>
+<a class="primary" href="/">返回教育线首页</a>
 <a class="ghost" href="/book/">进入《教育AI指挥官》阅读站</a>
 </div>
 </main>
